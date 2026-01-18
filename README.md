@@ -13,22 +13,22 @@ It blends a **Minimalist Organic UI**, **AI-powered intelligence**, and **real-t
 
 ## 📸 Application Preview
 
-
-<img width="941" height="805" alt="Screenshot 2026-01-08 140043" src="https://github.com/user-attachments/assets/df57a9bb-1808-4a6f-9ca0-71fe8ded3392" />
-<img width="942" height="814" alt="Screenshot 2026-01-08 140030" src="https://github.com/user-attachments/assets/d27428d4-45df-4a8e-918f-24b5c8db5da4" />
-<img width="979" height="727" alt="Screenshot 2026-01-08 140017" src="https://github.com/user-attachments/assets/2e11078d-cd7d-49cd-a273-8d03850b2056" />
-<img width="961" height="754" alt="Screenshot 2026-01-08 140004" src="https://github.com/user-attachments/assets/1824ceb3-f06a-4920-b384-d2f90681fc09" />
-<img width="1292" height="860" alt="Screenshot 2026-01-08 135954" src="https://github.com/user-attachments/assets/902f6bb9-edd8-4353-9f54-63be0ebaae10" />
-<img width="1288" height="813" alt="Screenshot 2026-01-08 135931" src="https://github.com/user-attachments/assets/13663b17-49a3-42fb-9e09-9c3e34c22409" />
-<img width="1250" height="632" alt="Screenshot 2026-01-08 135911" src="https://github.com/user-attachments/assets/c2ee62a8-3a8d-41de-9496-071a33e6b6da" />
-<img width="1302" height="732" alt="Screenshot 2026-01-08 135847" src="https://github.com/user-attachments/assets/97fe527b-c15a-4352-8f41-a551e192c1ca" />
-<img width="1268" height="863" alt="Screenshot 2026-01-08 135830" src="https://github.com/user-attachments/assets/81371e1d-18b8-4429-897b-1e1634c65339" />
-<img width="1264" height="862" alt="Screenshot 2026-01-08 135813" src="https://github.com/user-attachments/assets/74a9bc83-5b29-40c0-8560-1cb4a40a5fa7" />
-<img width="1240" height="858" alt="Screenshot 2026-01-08 135800" src="https://github.com/user-attachments/assets/fb9fa176-2065-4fa3-934d-22572e12f0b7" />
-<img width="1278" height="860" alt="Screenshot 2026-01-08 135746" src="https://github.com/user-attachments/assets/6a8f3f57-ca5f-483a-a20f-7292b1affea4" />
 <img width="1397" height="853" alt="Screenshot 2026-01-08 135651" src="https://github.com/user-attachments/assets/59aa2bb0-5c69-41fc-9a8b-9370e2857cfa" />
+<img width="1278" height="860" alt="Screenshot 2026-01-08 135746" src="https://github.com/user-attachments/assets/6a8f3f57-ca5f-483a-a20f-7292b1affea4" />
+<img width="1240" height="858" alt="Screenshot 2026-01-08 135800" src="https://github.com/user-attachments/assets/fb9fa176-2065-4fa3-934d-22572e12f0b7" />
+<img width="1264" height="862" alt="Screenshot 2026-01-08 135813" src="https://github.com/user-attachments/assets/74a9bc83-5b29-40c0-8560-1cb4a40a5fa7" />
+<img width="1268" height="863" alt="Screenshot 2026-01-08 135830" src="https://github.com/user-attachments/assets/81371e1d-18b8-4429-897b-1e1634c65339" />
+<img width="941" height="805" alt="Screenshot 2026-01-08 140043" src="https://github.com/user-attachments/assets/df57a9bb-1808-4a6f-9ca0-71fe8ded3392" />
+<img width="1302" height="732" alt="Screenshot 2026-01-08 135847" src="https://github.com/user-attachments/assets/97fe527b-c15a-4352-8f41-a551e192c1ca" />
+<img width="942" height="814" alt="Screenshot 2026-01-08 140030" src="https://github.com/user-attachments/assets/d27428d4-45df-4a8e-918f-24b5c8db5da4" />
+<img width="1250" height="632" alt="Screenshot 2026-01-08 135911" src="https://github.com/user-attachments/assets/c2ee62a8-3a8d-41de-9496-071a33e6b6da" />
+<img width="979" height="727" alt="Screenshot 2026-01-08 140017" src="https://github.com/user-attachments/assets/2e11078d-cd7d-49cd-a273-8d03850b2056" />
+<img width="1288" height="813" alt="Screenshot 2026-01-08 135931" src="https://github.com/user-attachments/assets/13663b17-49a3-42fb-9e09-9c3e34c22409" />
+<img width="1292" height="860" alt="Screenshot 2026-01-08 135954" src="https://github.com/user-attachments/assets/902f6bb9-edd8-4353-9f54-63be0ebaae10" />
+<img width="961" height="754" alt="Screenshot 2026-01-08 140004" src="https://github.com/user-attachments/assets/1824ceb3-f06a-4920-b384-d2f90681fc09" />
 
 ## ✨ Core Features & Functionalities
+
 
 ### 🛍️ Premium Shopping Experience
 - Fluid product browsing with pagination & filtering
